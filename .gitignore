@@ -1,0 +1,17 @@
+# Environment
+.env
+venv/
+node_modules/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.log
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+
